@@ -25,6 +25,16 @@ I'm an **open-source enthusiast & developer** who loves turning ideas into real,
 
 > 中文：开源终端 AI 编码代理、小鸿文档中心、串口调试助手、WS63 烧录工具、GitCode MCP 服务器、Windows 代理管理器。
 
+## 🗂️ 作品集 · Portfolio (知识工作 & 创意)
+
+| Project | What it is |
+|---------|-----------|
+| [ai-doc-kit](https://github.com/suantea/ai-doc-kit) | AI 处理长文档（50页+）的三层拆解法：提示词包 + PDF 拆页工具 |
+| [meeting-minutes-kit](https://github.com/suantea/meeting-minutes-kit) | 会议纪要自动化：转写稿经 AI 三层提炼，生成纪要与待办清单（离线脚本） |
+| [tietie-virus](https://github.com/suantea/tietie-virus) | 防艾科普社交推理桌游《贴贴病毒》/《阻断七十二小时》：规则书 + 蒙特卡洛平衡仿真 |
+
+> 作品集：面向「每天处理大量文档、但不写代码」的专业人士的提效工具；另有一个用仿真驱动平衡设计的原创桌游。
+
 ## 💬 Let's connect
 
 - GitHub: [suantea](https://github.com/suantea)
