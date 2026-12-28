@@ -27,6 +27,9 @@ I'm an **open-source enthusiast & developer** who loves turning ideas into real,
 
 ## 🗂️ 作品集 · Portfolio (知识工作 & 创意)
 
+> 🌐 **作品集首页（六个作品一页看全）：https://suantea.github.io/portfolio/**
+
+
 | Project | What it is |
 |---------|-----------|
 | [ai-doc-kit](https://github.com/suantea/ai-doc-kit) | AI 处理长文档（50页+）的三层拆解法：提示词包 + PDF 拆页工具 |
