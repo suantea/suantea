@@ -31,6 +31,7 @@ I'm an **open-source enthusiast & developer** who loves turning ideas into real,
 |---------|-----------|
 | [ai-doc-kit](https://github.com/suantea/ai-doc-kit) | AI 处理长文档（50页+）的三层拆解法：提示词包 + PDF 拆页工具 |
 | [meeting-minutes-kit](https://github.com/suantea/meeting-minutes-kit) | 会议纪要自动化：转写稿经 AI 三层提炼，生成纪要与待办清单（离线脚本） |
+| [file-organizer](https://github.com/suantea/file-organizer) | 一键归档散乱文件：按类型/扩展名/日期分类，预览、不覆盖、可撤销 |
 | [ai-tool-guide](https://github.com/suantea/ai-tool-guide) | AI 工具选型对照表（知识工作者）：25+ 工具、七条场景线，区分实测与公开资料 |
 | [tietie-virus](https://github.com/suantea/tietie-virus) | 防艾科普社交推理桌游《贴贴病毒》/《阻断七十二小时》：规则书 + 蒙特卡洛平衡仿真 |
 
